@@ -1,0 +1,2 @@
+# freeCodeCamp_periodic_table_certification_project
+Solution to freeCodeCamp Periodic Table Certification project
